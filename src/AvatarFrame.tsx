@@ -5,7 +5,7 @@
 // Tuỳ chỉnh vị trí và wrap text ở đây:
 const TEXT_X = 400; // toạ độ X (giữa ảnh)
 const TEXT_Y = 752; // toạ độ Y (gần cuối ảnh)
-const MAX_CHARS_PER_LINE = 40; // S40ký tự tối đa mỗi dòng
+const MAX_CHARS_PER_LINE = 37; // S40ký tự tối đa mỗi dòng
 const LINE_HEIGHT = 32; // khoảng cách dòng
 
 // Component AvatarFrame: Cho phép người dùng tải ảnh lên, chèn vào khung, xem trước và xuất ảnh.
